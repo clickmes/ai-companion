@@ -60,7 +60,7 @@
             canvas.getContext('2d').drawImage(video, 0, 0, canvas.width, canvas.height);
             const base64Image = canvas.toDataURL('image/jpeg', 0.8).split(',')[1];
 
-            const url = `${WORKER_URL}/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
+            const url = `${WORKER_URL}/v1beta/models/gemini-3.5-flash:generateContent?key=${API_KEY}`;
             const payload = {
                 system_instruction: { parts: [{ text: SYSTEM_PROMPT }] },
                 contents: [{
